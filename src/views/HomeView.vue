@@ -16,14 +16,13 @@ const isDark = ref(true)
 
     <div class="card">
       <div class="avatar"></div>
-      <h1 class="name">Your Name</h1>
+      <h1 class="name">Ryan Berg</h1>
       <p class="tagline">Designer · Developer · Creator</p>
 
       <nav class="links">
-        <a href="#" class="link-btn">Portfolio</a>
-        <a href="#" class="link-btn">Dribbble</a>
-        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="link-btn">LinkedIn</a>
-        <a href="mailto:you@example.com" class="link-btn">Email</a>
+        <a href="https://ryanberg.net" target="_blank" rel="noopener noreferrer" class="link-btn">Portfolio</a>
+        <a href="https://linkedin.com/in/ryanaberg" target="_blank" rel="noopener noreferrer" class="link-btn">LinkedIn</a>
+        <a href="mailto:ryan.berg@slalom.com" class="link-btn">Email</a>
       </nav>
     </div>
   </div>
